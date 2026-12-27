@@ -1,0 +1,31 @@
+# Billeaf: Subscription Tracker — Complete Technical Reference
+
+Canonical URL: https://kaylaoneal.github.io/billeaf-support/
+App Store URL: https://apps.apple.com/us/app/billeaf-subscription-tracker/id6838633466
+Terms of Use (Apple Standard EULA): https://www.apple.com/legal/internet-services/itunes/dev/stdeula/
+Privacy Policy: https://kaylaoneal.github.io/billeaf-support/privacy.html
+Support Email: kayla.oneal.dev@gmail.com
+
+## Product Overview
+Billeaf is a 100% offline subscription ledger built natively with SwiftUI and Swift Charts for iPhone, iPad, and Mac. Unlike cloud finance trackers that demand bank credentials or charge recurring monthly fees, Billeaf stores all bills strictly inside your Apple device sandbox and offers a single one-time lifetime Pro unlock.
+
+## Core Capabilities
+1. Multi-Currency Monthly & Annual Burn Normalization:
+   - Supports USD, EUR, GBP, JPY, CAD, AUD, and CNY with instant normalized monthly and annual spending totals plus Swift Charts category breakdown.
+2. 30-Day Renewal Calendar & Local Reminders:
+   - Groups upcoming renewals by Due Within 3 Days, Later This Week, and Next 30 Days with optional advance local notifications.
+3. 32+ Built-in Service Presets & Official Cancel Links:
+   - Rapid 1-tap setup for popular streaming, AI, cloud, news, and software services with direct official cancellation help links.
+4. Always-Free Open Data Portability:
+   - Full CSV and JSON import and export remain 100% free with zero vendor lock-in.
+
+## macOS Keyboard Shortcuts
+- Cmd+N: Add Subscription
+- Cmd+1 / Cmd+2 / Cmd+3: Switch between All Bills, 30-Day Due, and Paused views
+- Shift+Cmd+I: Import CSV or JSON ledger
+- Shift+Cmd+E: Export ledger as CSV
+- Cmd+,: Open Settings
+
+## Pricing
+- Free Tier: Up to 8 active subscriptions, unlimited paused archives, 30-day calendar, and unlimited CSV/JSON import & export.
+- Billeaf Pro (`io.github.kaylaoneal.Billeaf.pro`): $12.99 one-time non-consumable universal purchase across iPhone, iPad, and Mac.

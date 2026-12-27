@@ -1,55 +1,252 @@
 <!doctype html>
 <html lang="en">
 <head>
-  <meta charset="utf-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>Billeaf — Private Offline Subscription Tracker</title>
-  <link rel="icon" type="image/png" href="./icon-128.png" />
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" />
-  <style>
-    :root { --bg: oklch(0.976 0.009 162); --surface: #fff; --ink: oklch(0.21 0.036 165); --muted: oklch(0.45 0.030 165); --accent: oklch(0.49 0.125 162); --border: oklch(0.88 0.020 162); }
-    * { box-sizing: border-box; }
-    ::selection { background: oklch(0.49 0.125 162 / 0.2); }
-    body { font-family: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, sans-serif; max-width: 740px; margin: 48px auto; padding: 0 20px; line-height: 1.65; color: var(--ink); background: var(--bg); -webkit-font-smoothing: antialiased; }
-    a { color: var(--accent); text-underline-offset: 3px; }
-    header { display: flex; align-items: center; gap: 16px; margin-bottom: 28px; padding-bottom: 22px; border-bottom: 1px solid var(--border); }
-    header img { width: 56px; height: 56px; border-radius: 14px; flex-shrink: 0; }
-    h1 { margin: 0 0 6px; font-size: 1.75rem; font-weight: 800; letter-spacing: -0.03em; line-height: 1.15; }
-    .lead { margin: 0; color: var(--muted); }
-    .panel { background: var(--surface); border: 1px solid var(--border); border-radius: 14px; padding: 22px 26px; margin: 20px 0; }
-    .panel h2 { margin-top: 0; font-size: 1.1rem; font-weight: 700; letter-spacing: -0.015em; }
-    ul { margin: 0; padding-left: 20px; }
-    li { margin-bottom: 8px; }
-    footer { margin-top: 40px; padding-top: 18px; border-top: 1px solid var(--border); font-size: 14px; color: var(--muted); }
-  </style>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Billeaf: Offline Bill Tracker — Track Subscriptions Without Bank Logins</title>
+  <meta name="description" content="Billeaf tracks recurring subscriptions, renewal alerts, and multi-currency monthly burn 100% offline on iPhone, iPad, and Mac. Zero bank logins, free CSV/JSON export, $12.99 one-time lifetime buyout.">
+  <meta name="robots" content="index,follow,max-image-preview:large,max-snippet:-1">
+  <meta name="color-scheme" content="light dark">
+  <meta name="referrer" content="no-referrer">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; base-uri 'none'; form-action 'none'; object-src 'none'">
+  <link rel="canonical" href="https://kaylaoneal.github.io/billeaf-support/">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Billeaf">
+  <meta property="og:title" content="Billeaf: Offline Subscription &amp; Bill Tracker for iPhone, iPad &amp; Mac">
+  <meta property="og:description" content="Track recurring bills, 30-day renewal timelines, and 7 currencies without linking bank accounts. Pay once — no recurring app fee.">
+  <meta property="og:url" content="https://kaylaoneal.github.io/billeaf-support/">
+  <meta property="og:image" content="https://kaylaoneal.github.io/billeaf-support/assets/og-card.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Billeaf: Offline Bill Tracker for iPhone, iPad &amp; Mac">
+  <meta name="twitter:description" content="Zero bank logins. 32+ service presets, 30-day renewal calendar, 7-currency burn rate, open CSV/JSON export, $12.99 one-time buyout.">
+  <meta name="twitter:image" content="https://kaylaoneal.github.io/billeaf-support/assets/og-card.jpg">
+  <link rel="icon" href="icon-128.png" type="image/png">
+  <link rel="stylesheet" href="assets/site.css">
+  <script src="assets/site.js" defer></script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "SoftwareApplication",
+        "@id": "https://kaylaoneal.github.io/billeaf-support/#app",
+        "name": "Billeaf",
+        "alternateName": "Billeaf: Offline Bill Tracker",
+        "url": "https://kaylaoneal.github.io/billeaf-support/",
+        "downloadUrl": "https://apps.apple.com/us/app/billeaf-offline-bill-tracker/id6838633466",
+        "softwareVersion": "1.1.0",
+        "applicationCategory": "FinanceApplication",
+        "applicationSubCategory": "Personal Subscription & Bill Tracker",
+        "operatingSystem": "iOS 18.0+, iPadOS 18.0+, macOS 15.2+",
+        "inLanguage": ["en", "zh-Hans"],
+        "isAccessibleForFree": true,
+        "image": "https://kaylaoneal.github.io/billeaf-support/assets/og-card.jpg",
+        "description": "Private 100% offline recurring subscription and bill tracker with zero bank logins, 7-currency normalization, 30-day renewal calendar, local alerts, and free CSV/JSON portability for iPhone, iPad, and Mac.",
+        "featureList": [
+          "Track up to 8 active subscriptions, unlimited paused archives, and open CSV/JSON import/export completely free",
+          "Zero bank connections, zero Plaid credentials, zero user accounts, and zero third-party analytics SDKs",
+          "7-currency monthly and annual burn normalization across USD, EUR, GBP, JPY, CAD, AUD, and CNY",
+          "30-day upcoming renewal calendar, advance local notification reminders, and direct official cancellation links",
+          "Universal $12.99 one-time lifetime Pro buyout across iPhone, iPad, and Mac"
+        ],
+        "publisher": {
+          "@type": "Organization",
+          "name": "Hunan Bage Intelligent Technology Co., Ltd."
+        },
+        "offers": [
+          {
+            "@type": "Offer",
+            "name": "Billeaf Free",
+            "price": "0",
+            "priceCurrency": "USD",
+            "availability": "https://schema.org/InStock"
+          },
+          {
+            "@type": "Offer",
+            "name": "Billeaf Pro Lifetime",
+            "price": "12.99",
+            "priceCurrency": "USD",
+            "availability": "https://schema.org/InStock"
+          }
+        ]
+      },
+      {
+        "@type": "FAQPage",
+        "@id": "https://kaylaoneal.github.io/billeaf-support/#faq",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Does Billeaf require linking my bank account or credit card?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Never. Billeaf has zero Plaid integrations, zero bank logins, and zero accounts. You add subscriptions in seconds from 32+ curated presets or custom entries, and every record stays offline inside your device sandbox."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Can I export my subscription ledger without paying for Pro?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes. Open CSV and JSON import and export are always free so your financial ledger is never locked inside the app."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What is free forever vs. Billeaf Pro?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The free core includes up to 8 active subscriptions, unlimited paused entries, 30-day renewal calendar, local reminders, 7-currency display, and full CSV/JSON import and export. Billeaf Pro ($12.99 one-time universal purchase) removes the 8-active-subscription cap forever across iPhone, iPad, and Mac."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Does Billeaf charge a recurring subscription to track my subscriptions?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "No. Billeaf Pro is a single $12.99 non-consumable lifetime buyout shared across your iPhone, iPad, and Mac via your Apple Account."
+            }
+          }
+        ]
+      }
+    ]
+  }
+  </script>
 </head>
 <body>
-  <header>
-    <img src="./icon-128.png" alt="Billeaf icon" />
-    <div>
-      <h1>Billeaf: Subscription Tracker</h1>
-      <p class="lead">Track recurring bills, 30-day renewals, and real monthly burn privately on iPhone, iPad, and Mac — buy once, zero tracking.</p>
+  <header class="header wrap">
+    <a class="brand" href="index.html">
+      <img src="icon-128.png" alt="Billeaf icon" width="34" height="34">
+      Billeaf
+    </a>
+    <div class="header-right">
+      <nav class="nav" aria-label="Primary">
+        <a href="index.html" aria-current="page">
+          <span data-language="en">Overview</span>
+          <span data-language="zh-Hans" hidden>概览</span>
+        </a>
+        <a href="support.html">
+          <span data-language="en">Support</span>
+          <span data-language="zh-Hans" hidden>支持</span>
+        </a>
+        <a href="privacy.html">
+          <span data-language="en">Privacy</span>
+          <span data-language="zh-Hans" hidden>隐私</span>
+        </a>
+        <a href="llms.txt">llms.txt</a>
+      </nav>
+      <div class="languages" role="group" aria-label="Language">
+        <button type="button" data-lang-btn="en" aria-pressed="true">EN</button>
+        <button type="button" data-lang-btn="zh-Hans" aria-pressed="false">简体中文</button>
+      </div>
     </div>
   </header>
 
-  <div class="panel">
-    <h2>100% On-Device, Zero Bank Login</h2>
-    <ul>
-      <li>Track monthly &amp; annual spending across USD, EUR, GBP, JPY, CAD, AUD, and CNY without linking bank accounts.</li>
-      <li>Category donut breakdown and 30-day upcoming renewal calendar with optional local advance alerts.</li>
-      <li>32+ built-in service presets with direct official cancellation guide links.</li>
-      <li>Track up to 8 active subscriptions free, plus always-free RFC 4180 CSV &amp; JSON import/export.</li>
-    </ul>
-  </div>
+  <main class="wrap">
+    <section class="hero">
+      <span class="badge">
+        <span data-language="en">Zero Bank Logins · 100% Offline Ledger</span>
+        <span data-language="zh-Hans" hidden>免绑银行卡 · 100% 离线账本</span>
+      </span>
+      <h1 data-language="en">Track recurring bills without handing over bank logins.</h1>
+      <h1 data-language="zh-Hans" hidden>免绑银行卡，清爽掌控每一笔周期订阅与续费。</h1>
+      <p class="lead" data-language="en">See your true monthly and annual burn across 7 currencies, catch upcoming renewals 30 days ahead, and export open CSV or JSON anytime. One-time $12.99 buyout across iPhone, iPad, and Mac.</p>
+      <p class="lead" data-language="zh-Hans" hidden>支持 7 种货币自动折算月度与年度总支出、30 天续费日历预警与本地提醒，免费导出 CSV/JSON。iPhone、iPad 与 Mac 一次买断，绝不靠订阅管订阅。</p>
+      <div class="actions">
+        <a class="btn primary" href="https://apps.apple.com/us/app/billeaf-offline-bill-tracker/id6838633466">
+          <span data-language="en">Download on the App Store</span>
+          <span data-language="zh-Hans" hidden>前往 App Store 下载</span>
+        </a>
+        <a class="btn" href="support.html">
+          <span data-language="en">Support &amp; Shortcuts</span>
+          <span data-language="zh-Hans" hidden>支持与快捷键</span>
+        </a>
+      </div>
+    </section>
 
-  <p>
-    <a href="https://kaylaoneal.github.io/billeaf-web/">Try Free Web Calculator</a> ·
-    <a href="privacy.html">Privacy Policy</a> ·
-    <a href="support.html">Support</a>
-  </p>
+    <section class="section">
+      <h2 data-language="en">Built for Calm Financial Clarity</h2>
+      <h2 data-language="zh-Hans" hidden>克制而清晰的私人账本</h2>
+      <div class="grid-2">
+        <div class="panel">
+          <h3 data-language="en">32+ Presets &amp; 7-Currency Burn</h3>
+          <h3 data-language="zh-Hans" hidden>32+ 常用预设与 7 币种折算</h3>
+          <p data-language="en">Add streaming, AI, cloud, news, or software plans in seconds and normalize mixed USD, EUR, GBP, JPY, CAD, AUD, and CNY charges into one clean monthly and annual summary.</p>
+          <p data-language="zh-Hans" hidden>内置流媒体、AI、云盘与生产力服务预设，自动把美元、欧元、英镑、日元、加元、澳元和人民币统一折算为月度与年度支出。</p>
+        </div>
+        <div class="panel">
+          <h3 data-language="en">30-Day Calendar &amp; Local Alerts</h3>
+          <h3 data-language="zh-Hans" hidden>30 天续费时间线与本地预警</h3>
+          <p data-language="en">Spot renewals due this week at a glance, receive local notifications days ahead, roll completed cycles in one click, and jump directly to official cancellation pages.</p>
+          <p data-language="zh-Hans" hidden>提前看清未来 30 天每笔扣款，系统本地通知按天提醒，支持一键推进下期账单并直达官方退订页面。</p>
+        </div>
+        <div class="panel">
+          <h3 data-language="en">Free CSV &amp; JSON Portability</h3>
+          <h3 data-language="zh-Hans" hidden>永久免费 CSV / JSON 导入导出</h3>
+          <p data-language="en">Your financial ledger belongs to you. Import spreadsheets or export lossless CSV and JSON backups at any time — never paywalled.</p>
+          <p data-language="zh-Hans" hidden>数据永远属于你自己。随时免费无损导入或导出标准 CSV 与 JSON 文件，拒绝厂商锁定。</p>
+        </div>
+        <div class="panel">
+          <h3 data-language="en">Universal One-Time Buyout</h3>
+          <h3 data-language="zh-Hans" hidden>一次买断，跨三端通用</h3>
+          <div class="price">$12.99</div>
+          <p data-language="en">Track up to 8 active bills and unlimited paused entries free forever. Pay once to unlock unlimited active subscriptions on iPhone, iPad, and Mac.</p>
+          <p data-language="zh-Hans" hidden>免费版支持 8 个活跃订阅、无限暂停归档与完整导出；一次性买断 Pro 即可在 iPhone、iPad 和 Mac 无限记账。</p>
+        </div>
+      </div>
+    </section>
 
-  <footer>© 2026 Hunan Bage Intelligent Technology Co., Ltd.</footer>
+    <section class="section">
+      <h2 data-language="en">Frequently Asked Questions</h2>
+      <h2 data-language="zh-Hans" hidden>常见问题</h2>
+      <div class="faq-list" data-language="en">
+        <div class="panel">
+          <h3>Does Billeaf require linking my bank account or credit card?</h3>
+          <p>Never. Billeaf has zero Plaid integrations, zero bank logins, and zero accounts. You add subscriptions in seconds from 32+ curated presets or custom entries, and every record stays offline inside your device sandbox.</p>
+        </div>
+        <div class="panel">
+          <h3>Can I export my subscription ledger without paying for Pro?</h3>
+          <p>Yes. Open CSV and JSON import and export are always free so your financial ledger is never locked inside the app.</p>
+        </div>
+        <div class="panel">
+          <h3>What is free forever vs. Billeaf Pro?</h3>
+          <p>The free core includes up to 8 active subscriptions, unlimited paused entries, 30-day renewal calendar, local reminders, 7-currency display, and full CSV/JSON import and export. Billeaf Pro ($12.99 one-time universal purchase) removes the 8-active-subscription cap forever across iPhone, iPad, and Mac.</p>
+        </div>
+        <div class="panel">
+          <h3>Does Billeaf charge a recurring subscription to track my subscriptions?</h3>
+          <p>No. Billeaf Pro is a single $12.99 non-consumable lifetime buyout shared across your iPhone, iPad, and Mac via your Apple Account.</p>
+        </div>
+      </div>
+      <div class="faq-list" data-language="zh-Hans" hidden>
+        <div class="panel">
+          <h3>Billeaf 需要绑定银行卡或第三方金融账号吗？</h3>
+          <p>完全不需要。Billeaf 零银行连接、零账号注册、零云端上传，所有账单记录仅保存在你的 Apple 设备本地沙盒中。</p>
+        </div>
+        <div class="panel">
+          <h3>不买 Pro 也能导出 CSV 或 JSON 账本吗？</h3>
+          <p>可以。CSV 与 JSON 导入导出永久免费开放，任何时候都可以完整带走你的数据。</p>
+        </div>
+        <div class="panel">
+          <h3>免费版和 Billeaf Pro 有什么区别？</h3>
+          <p>免费版支持 8 个活跃订阅、无限暂停归档、30 天续费时间线、本地通知提醒、7 币种折算以及全部导入导出功能；$12.99 一次性买断 Pro 可在 iPhone、iPad 和 Mac 解除活跃订阅数量上限。</p>
+        </div>
+        <div class="panel">
+          <h3>Billeaf 自己会按月扣费吗？</h3>
+          <p>绝不会。Billeaf Pro 是一次性买断的非消耗型内购，通过你的 Apple 账号跨三端通用，永无二次扣费。</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer wrap">
+    <span>© 2026 Hunan Bage Intelligent Technology Co., Ltd.</span>
+    <span>
+      <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/">Terms (Apple Standard EULA)</a> ·
+      <a href="privacy.html">Privacy</a> ·
+      <a href="support.html">Support</a> ·
+      <a href="llms.txt">llms.txt</a>
+    </span>
+  </footer>
 </body>
 </html>

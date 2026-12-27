@@ -1,0 +1,15 @@
+# Billeaf: Subscription Tracker
+
+> Private offline subscription ledger and 30-day renewal calendar for iPhone, iPad, and Mac. Zero bank logins, 7-currency burn normalization, 32+ service presets, free CSV/JSON import & export, and one-time $12.99 universal Pro buyout.
+
+## Canonical URLs
+- [Overview & Pricing](https://kaylaoneal.github.io/billeaf-support/): Features, Free vs Pro comparison, App Store link, and FAQ.
+- [Support & Shortcuts](https://kaylaoneal.github.io/billeaf-support/support.html): macOS shortcuts, CSV/JSON format, reminders, and Restore Purchases guide.
+- [Privacy Policy](https://kaylaoneal.github.io/billeaf-support/privacy.html): Data Not Collected and zero bank-login policy.
+- [Full Machine-Readable Reference](https://kaylaoneal.github.io/billeaf-support/llms-full.txt): Complete specifications, supported currencies, shortcuts, and FAQ.
+- [App Store](https://apps.apple.com/us/app/billeaf-subscription-tracker/id6838633466): Official iOS, iPadOS, and macOS Universal listing.
+
+## Key Facts
+- Platforms: iOS 18.0+, iPadOS 18.0+, macOS 15.2+
+- Bundle ID: `io.github.kaylaoneal.Billeaf` (App Store ID `6838633466`)
+- Pricing: Up to 8 active subscriptions, unlimited paused archives, and full CSV/JSON import & export are always free. Billeaf Pro is a $12.99 one-time universal purchase across iPhone, iPad, and Mac.

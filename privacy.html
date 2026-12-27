@@ -1,47 +1,101 @@
 <!doctype html>
 <html lang="en">
 <head>
-  <meta charset="utf-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>Privacy Policy — Billeaf</title>
-  <link rel="icon" type="image/png" href="./icon-128.png" />
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" />
-  <style>
-    :root { --bg: oklch(0.976 0.009 162); --surface: #fff; --ink: oklch(0.21 0.036 165); --muted: oklch(0.45 0.030 165); --accent: oklch(0.49 0.125 162); --border: oklch(0.88 0.020 162); }
-    body { font-family: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, sans-serif; max-width: 740px; margin: 48px auto; padding: 0 20px; line-height: 1.65; color: var(--ink); background: var(--bg); -webkit-font-smoothing: antialiased; }
-    a { color: var(--accent); text-underline-offset: 3px; }
-    h1 { font-size: 1.85rem; font-weight: 800; letter-spacing: -0.03em; }
-    h2 { font-size: 1.15rem; margin-top: 28px; }
-    footer { margin-top: 40px; padding-top: 18px; border-top: 1px solid var(--border); font-size: 14px; color: var(--muted); }
-  </style>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Billeaf Privacy Policy</title>
+  <meta name="description" content="Billeaf Privacy Policy: zero data collected, zero bank logins, zero accounts, zero analytics SDKs. Every subscription stays offline inside your Apple sandbox.">
+  <meta name="robots" content="index,follow">
+  <meta name="color-scheme" content="light dark">
+  <meta name="referrer" content="no-referrer">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; base-uri 'none'; form-action 'none'; object-src 'none'">
+  <link rel="canonical" href="https://kaylaoneal.github.io/billeaf-support/privacy.html">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Billeaf">
+  <meta property="og:title" content="Billeaf Privacy Policy">
+  <meta property="og:description" content="Billeaf collects zero user data, requires zero bank logins or accounts, and keeps every subscription offline inside your device sandbox.">
+  <meta property="og:url" content="https://kaylaoneal.github.io/billeaf-support/privacy.html">
+  <meta property="og:image" content="https://kaylaoneal.github.io/billeaf-support/assets/og-card.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Billeaf Privacy Policy">
+  <meta name="twitter:description" content="Zero data collected. Zero bank logins. 100% offline subscription ledger.">
+  <meta name="twitter:image" content="https://kaylaoneal.github.io/billeaf-support/assets/og-card.jpg">
+  <link rel="icon" href="icon-128.png" type="image/png">
+  <link rel="stylesheet" href="assets/site.css">
+  <script src="assets/site.js" defer></script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "WebPage",
+    "name": "Billeaf Privacy Policy",
+    "url": "https://kaylaoneal.github.io/billeaf-support/privacy.html",
+    "inLanguage": ["en", "zh-Hans"]
+  }
+  </script>
 </head>
 <body>
-  <h1>Privacy Policy</h1>
-  <p><strong>Effective date:</strong> November 24, 2026</p>
+  <header class="header wrap">
+    <a class="brand" href="index.html">
+      <img src="icon-128.png" alt="Billeaf icon" width="34" height="34">
+      Billeaf
+    </a>
+    <div class="header-right">
+      <nav class="nav" aria-label="Primary">
+        <a href="index.html"><span data-language="en">Overview</span><span data-language="zh-Hans" hidden>概览</span></a>
+        <a href="support.html"><span data-language="en">Support</span><span data-language="zh-Hans" hidden>支持</span></a>
+        <a href="privacy.html" aria-current="page"><span data-language="en">Privacy</span><span data-language="zh-Hans" hidden>隐私</span></a>
+        <a href="llms.txt">llms.txt</a>
+      </nav>
+      <div class="languages" role="group" aria-label="Language">
+        <button type="button" data-lang-btn="en" aria-pressed="true">EN</button>
+        <button type="button" data-lang-btn="zh-Hans" aria-pressed="false">简体中文</button>
+      </div>
+    </div>
+  </header>
 
-  <p>Billeaf: Subscription Tracker runs completely offline on your device without bank account connections, user accounts, or analytics tracking.</p>
+  <main class="wrap">
+    <section class="hero">
+      <h1 data-language="en">Privacy Policy</h1>
+      <h1 data-language="zh-Hans" hidden>隐私政策</h1>
+      <p class="lead" data-language="en">Effective Date: December 28, 2026 · Data Not Collected.</p>
+      <p class="lead" data-language="zh-Hans" hidden>生效日期：2026 年 12 月 28 日 · 不收集任何用户数据。</p>
+    </section>
 
-  <h2>1. Data We Do Not Collect</h2>
-  <ul>
-    <li>We do not collect, transmit, store, or sell your subscriptions, amounts, renewal dates, notes, or exported CSV/JSON files.</li>
-    <li>Billeaf does not use third-party analytics SDKs, advertising identifiers, or Plaid/bank aggregation services.</li>
-  </ul>
+    <section class="section faq-list">
+      <div class="panel">
+        <h3 data-language="en">1. Zero Data Collection</h3>
+        <h3 data-language="zh-Hans" hidden>1. 零数据收集</h3>
+        <p data-language="en">Billeaf does not collect, transmit, store, sell, or share any personal or financial data. All subscription names, amounts, currencies, renewal schedules, notes, and CSV/JSON exports remain strictly inside your local Apple app sandbox.</p>
+        <p data-language="zh-Hans" hidden>Billeaf 不收集、不上传、不存储、不出售也不共享任何个人或财务信息。所有订阅名称、金额、币种、续费日期、备注及导出文件均仅留在你设备的本地沙盒中。</p>
+      </div>
+      <div class="panel">
+        <h3 data-language="en">2. No Bank Logins, Accounts, or Trackers</h3>
+        <h3 data-language="zh-Hans" hidden>2. 无银行连接、无账号、无统计追踪</h3>
+        <p data-language="en">Billeaf does not request bank credentials, Plaid tokens, sign-in accounts, advertising identifiers, or third-party analytics or crash SDKs. Optional renewal reminders are scheduled locally through Apple's UserNotifications framework.</p>
+        <p data-language="zh-Hans" hidden>应用不包含任何银行连接接口、账户登录、广告标识符或第三方统计/崩溃 SDK。续费提醒仅通过系统本地通知框架在设备端触发。</p>
+      </div>
+      <div class="panel">
+        <h3 data-language="en">3. StoreKit In-App Purchases</h3>
+        <h3 data-language="zh-Hans" hidden>3. Apple StoreKit 应用内购买</h3>
+        <p data-language="en">Optional Billeaf Pro lifetime purchases are processed exclusively by Apple StoreKit. We never receive your payment details or billing address. License terms follow <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/">Apple's Standard EULA</a>.</p>
+        <p data-language="zh-Hans" hidden>可选的 Billeaf Pro 一次性买断完全由 Apple StoreKit 处理，我们无法获取你的支付方式或账单信息。许可协议遵循 <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/">Apple 标准 EULA</a>。</p>
+      </div>
+      <div class="panel">
+        <h3 data-language="en">4. Contact</h3>
+        <h3 data-language="zh-Hans" hidden>4. 联系方式</h3>
+        <p data-language="en">Questions regarding privacy? Email <a href="mailto:support@kclaw.me">support@kclaw.me</a>.</p>
+        <p data-language="zh-Hans" hidden>如有隐私相关疑问，请发送邮件至 <a href="mailto:support@kclaw.me">support@kclaw.me</a>。</p>
+      </div>
+    </section>
+  </main>
 
-  <h2>2. Local Storage &amp; Notifications</h2>
-  <ul>
-    <li>Your subscription ledger and preferences are stored solely inside your device's sandboxed app container.</li>
-    <li>If you enable renewal reminders, alerts are scheduled locally by your operating system using <code>UNUserNotificationCenter</code>.</li>
-  </ul>
-
-  <h2>3. Purchases</h2>
-  <p>Billeaf Pro ($12.99 one-time universal unlock across iPhone, iPad, and Mac) is processed securely by Apple through App Store In-App Purchase. We never see your payment credentials.</p>
-
-  <h2>4. Contact</h2>
-  <p>Privacy questions? Email <a href="mailto:kayla.oneal.dev@gmail.com">kayla.oneal.dev@gmail.com</a>.</p>
-
-  <p><a href="index.html">Back to Billeaf</a> · <a href="support.html">Support</a></p>
-  <footer>© 2026 Hunan Bage Intelligent Technology Co., Ltd.</footer>
+  <footer class="footer wrap">
+    <span>© 2026 Hunan Bage Intelligent Technology Co., Ltd.</span>
+    <span>
+      <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/">Terms (Apple Standard EULA)</a> ·
+      <a href="support.html">Support</a> ·
+      <a href="index.html">Home</a>
+    </span>
+  </footer>
 </body>
 </html>
